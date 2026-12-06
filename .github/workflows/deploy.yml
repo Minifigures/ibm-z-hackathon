@@ -38,6 +38,9 @@ on:
           - backend
           - frontend
 
+permissions:
+  contents: read
+
 concurrency:
   group: deploy-code-engine
   cancel-in-progress: false

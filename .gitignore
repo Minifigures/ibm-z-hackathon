@@ -3,6 +3,12 @@
 .env.local
 .env.*.local
 *.env
+.env.*
+!.env.example
+
+# Keys and certificates
+*.pem
+*.key
 
 # Python
 __pycache__/
